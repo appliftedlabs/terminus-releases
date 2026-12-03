@@ -3,5 +3,7 @@
   "plugin": "1.0.0",
   "notes": "Terminus 1.0.0, the launch release: trackpad mode for the game menus, Enter at every place the game offers it, wheel buttons for the radio and PC volume, plus navigation, real switches, radio, coach mode, cab and career.",
   "pluginUrl": "https://github.com/Uplift3r/terminus-releases/releases/download/plugin-1.0.0/terminusdeck.dll",
-  "pluginSha256": "bb190a30c479d64c8e084182b704b08ceb1c1dfe50cfa613e11f4686b36de2d3"
+  "pluginSha256": "bb190a30c479d64c8e084182b704b08ceb1c1dfe50cfa613e11f4686b36de2d3",
+  "pluginPage": "https://github.com/Uplift3r/terminus-releases/releases/tag/plugin-1.0.0",
+  "pluginZip": "https://github.com/Uplift3r/terminus-releases/releases/download/plugin-1.0.0/Terminus-Plugin-1.0.0.zip"
 }
